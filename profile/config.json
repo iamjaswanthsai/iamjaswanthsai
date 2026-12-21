@@ -1,0 +1,53 @@
+{
+  "name": "Jaswanth Sai Rajavarapu",
+  "display_name": "JASWANTH",
+  "username": "iamjaswanthsai",
+  "role": "Applied AI Engineer",
+  "company": "Cognizant",
+  "location": "Bengaluru, India",
+  "education": "VIT Chennai CSE (AI/ML) 2025",
+  "tagline": "Applied AI Engineer who ships measured LLM systems",
+  "avatar": "profile/avatar.jpg",
+  "links": {
+    "github": "https://github.com/iamjaswanthsai",
+    "linkedin": "https://www.linkedin.com/in/jaswanthsai",
+    "email": "jaswanthsai1002@gmail.com"
+  },
+  "metrics": [
+    {"label": "retrieval precision", "value": "87%"},
+    {"label": "recall", "value": "91%"},
+    {"label": "p95 latency", "value": "<300ms"},
+    {"label": "users served", "value": "12k+"},
+    {"label": "events / day", "value": "500K+"},
+    {"label": "uptime", "value": "99.4%"},
+    {"label": "YOLO thesis mAP@50", "value": "92.1%"}
+  ],
+  "about": [
+    {"hash": "a1b2c3d", "ref": "(HEAD -> main)", "message": "shipping evaluated RAG + agent systems", "when": "today"},
+    {"hash": "e4f5a6b", "ref": "", "message": "cut inference cost 22%, hallucinations 12% via RAGAS loop", "when": "2026"},
+    {"hash": "7c8d9e0", "ref": "", "message": "hybrid BM25 + vector retrieval with reranking — 87% precision", "when": "2026"},
+    {"hash": "f0a1b2c", "ref": "", "message": "Java/Spring microservices + Kafka ETL at Cognizant, 99.4% uptime", "when": "2026"},
+    {"hash": "3d4e5f6", "ref": "", "message": "thesis: YOLO accident detection, 92.1% mAP@50, ANPR alerts", "when": "2025"},
+    {"hash": "6a7b8c9", "ref": "", "message": "init: BTech CSE (AI/ML), VIT Chennai", "when": "2025"}
+  ],
+  "stack": [
+    {"abbr": "Py", "name": "Python", "color": "#3776AB"},
+    {"abbr": "LC", "name": "LangChain", "color": "#1C7C6B"},
+    {"abbr": "Ch", "name": "ChromaDB", "color": "#FF6B35"},
+    {"abbr": "FA", "name": "FastAPI", "color": "#009688"},
+    {"abbr": "Ja", "name": "Java", "color": "#ED8B00"},
+    {"abbr": "Sp", "name": "Spring Boot", "color": "#6DB33F"},
+    {"abbr": "Kf", "name": "Kafka", "color": "#6e7681"},
+    {"abbr": "PT", "name": "PyTorch", "color": "#EE4C2C"},
+    {"abbr": "YO", "name": "YOLOv11", "color": "#00BFFF"},
+    {"abbr": "Af", "name": "Airflow", "color": "#017CEE"},
+    {"abbr": "AW", "name": "AWS", "color": "#FF9900"},
+    {"abbr": "Dk", "name": "Docker", "color": "#2496ED"}
+  ],
+  "projects": [
+    {"name": "rag-chatbot", "description": "Production RAG: hybrid BM25 + vector search, RRF, reranking, eval harness", "url": "https://github.com/iamjaswanthsai/rag-chatbot"},
+    {"name": "code-review-bot", "description": "LLM agent reviewing GitHub PRs with categorized inline feedback", "url": "https://github.com/iamjaswanthsai/code-review-bot"},
+    {"name": "ai-agent-memory", "description": "Agent with episodic + semantic long-term memory, observable reasoning", "url": "https://github.com/iamjaswanthsai/ai-agent-memory"},
+    {"name": "voiceflow-bolna-dashboard", "description": "Enterprise voice-AI lead-qualification dashboard on Bolna, live demo", "url": "https://github.com/iamjaswanthsai/voiceflow-bolna-dashboard"}
+  ]
+}
