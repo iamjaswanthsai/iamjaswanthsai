@@ -1,45 +1,57 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="Jaswanth — Applied AI Engineer" src="assets/hero-dark.svg" width="100%">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/1-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/1-header-light.svg">
+  <img alt="Jaswanth — Applied AI Engineer who ships measured LLM systems" src="profile/cards/1-header-dark.svg" width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jaswanthsai"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-jaswanthsai-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:jaswanthsai1002@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-jaswanthsai1002@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-  <img alt="Location" src="https://img.shields.io/badge/Bengaluru-India-2ea44f?style=flat-square&logo=googlemaps&logoColor=white">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/2-about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/2-about-light.svg">
+  <img alt="About — git log timeline" src="profile/cards/2-about-dark.svg" width="100%">
+</picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
-    <img alt="About — git log" src="assets/about-dark.svg" width="100%">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/3-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/3-stack-light.svg">
+  <img alt="Tech stack" src="profile/cards/3-stack-dark.svg" width="100%">
+</picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-    <img alt="Stack" src="assets/stack-dark.svg" width="100%">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/4-stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/4-stats-light.svg">
+  <img alt="GitHub stats" src="profile/cards/4-stats-dark.svg" width="100%">
+</picture>
 
-### `$ ls ~/projects`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/5-languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/5-languages-light.svg">
+  <img alt="Languages by share of code" src="profile/cards/5-languages-dark.svg" width="100%">
+</picture>
 
-| Project | What it proves |
-|---|---|
-| [**rag-chatbot**](https://github.com/iamjaswanthsai/rag-chatbot) | Production RAG: hybrid BM25 + vector search, RRF, cross-encoder reranking, source-cited answers, eval harness |
-| [**code-review-bot**](https://github.com/iamjaswanthsai/code-review-bot) | LLM agent that reviews GitHub PRs with categorized, inline feedback (bugs, security, performance) |
-| [**ai-agent-memory**](https://github.com/iamjaswanthsai/ai-agent-memory) | Autonomous agent with episodic + semantic long-term memory and observable Think → Act → Observe traces |
-| [**voiceflow-bolna-dashboard**](https://github.com/iamjaswanthsai/voiceflow-bolna-dashboard) | Enterprise voice-AI lead-qualification dashboard on Bolna — [live demo](https://voiceflow-bolna-dashboard.onrender.com) |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/6-streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/6-streak-light.svg">
+  <img alt="Contribution streak, last year" src="profile/cards/6-streak-dark.svg" width="100%">
+</picture>
 
-### `$ cat currently.txt`
+<a href="https://github.com/iamjaswanthsai?tab=repositories">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/7-projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/7-projects-light.svg">
+  <img alt="Projects" src="profile/cards/7-projects-dark.svg" width="100%">
+</picture>
+</a>
 
-- 🔭 Building evaluated LLM systems — retrieval quality, latency and cost as first-class metrics
-- 🌱 Going deeper on open-weight model serving (vLLM) and agent frameworks
-- 💬 Ask me about RAG evaluation, hybrid search, or shipping AI on production backends
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/jaswanthsai) — open to Applied AI / LLM Engineer roles
+<a href="https://www.linkedin.com/in/jaswanthsai">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/8-links-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/8-links-light.svg">
+  <img alt="Links — GitHub, LinkedIn, email" src="profile/cards/8-links-dark.svg" width="100%">
+</picture>
+</a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/9-footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/9-footer-light.svg">
+  <img alt="Thanks for stopping by" src="profile/cards/9-footer-dark.svg" width="100%">
+</picture>
